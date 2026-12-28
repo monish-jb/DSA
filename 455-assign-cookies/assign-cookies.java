@@ -4,18 +4,13 @@ class Solution {
         Arrays.sort(s);
         int i=0;
         int k=0;
-        int count=0;
         while(i<s.length){
             if(s[i]>=g[k]){
                 k++;
-                i++;
-                count++;
             }
-            else{
-                i++;
-            }
+            i++;
             if(k==g.length)break;
         } 
-        return count;  
+        return k;  
     }
 }
